@@ -1,0 +1,21 @@
+# Python / editor leftovers
+__pycache__/
+*.pyc
+*.pkl
+*.bak
+*.tmp
+.vs/
+.vscode/
+
+# Generated binaries, archives and runtime data
+*.bundle
+*.zip
+*.7z
+*.exe
+*.dll
+*.asi
+*.umd
+*.idx
+*.save
+*.dmp
+*.pcap
