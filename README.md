@@ -62,6 +62,7 @@ Reverse-engineering notes for the PC version of Splinter Cell: Conviction (retai
 | [coop-netcode.md](coop-netcode.md) | Quazal SyncSim lockstep, `[NetZ]` keys, co-op frame delta, cross-CPU desync causes, community LAN fixes |
 | [coop-settings-sync.md](coop-settings-sync.md) | IsHost, session / SyncSim state, sending mod settings from host to guest |
 | [frame-interpolation.md](frame-interpolation.md) | The SyncSim step-wait loop, the client draw path (Client Tick → Repaint → Draw → 0x789A6D), the view context, extra frames and camera smoothing between co-op steps |
+| [localization.md](localization.md) | The 13 languages, `.lang` files beside mod INIs, the manager string table, mod text in Discord, fonts, Arabic display order and RTL layout |
 
 Supporting material:
 
